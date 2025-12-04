@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="BibliotecaB.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:BibliotecaB"
+    xmlns:pages="clr-namespace:BibliotecaB.Pages"
+    
+    Shell.FlyoutBehavior="Flyout"
+    Title="BibliotecaB">
+
+    <ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate pages:CrudPage}"
+        Route="CrudPage" />
+
+    <ShellContent
+       Title="Catalogo"
+       ContentTemplate="{DataTemplate pages:CatalogoPage}"
+       Route="CatalogoPage" />
+
+    <ShellContent
+       Title="Detalle"
+       ContentTemplate="{DataTemplate pages:DetallePage}"
+       Route="DetallePage" />
+
+</Shell>

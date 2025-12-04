@@ -1,0 +1,312 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|c:\\users\\diloy\\source\\repos\\bibliotecab\\viewmodels\\librocrudviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|solutionrelative:viewmodels\\librocrudviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|c:\\users\\diloy\\source\\repos\\bibliotecab\\pages\\crudpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|solutionrelative:pages\\crudpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|c:\\users\\diloy\\source\\repos\\bibliotecab\\viewmodels\\catalogoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|solutionrelative:viewmodels\\catalogoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|c:\\users\\diloy\\source\\repos\\bibliotecab\\repositorios\\librorespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|solutionrelative:repositorios\\librorespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|c:\\users\\diloy\\source\\repos\\bibliotecab\\models\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|solutionrelative:models\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|c:\\users\\diloy\\source\\repos\\bibliotecab\\viewmodels\\detalleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|solutionrelative:viewmodels\\detalleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|c:\\users\\diloy\\source\\repos\\bibliotecab\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|solutionrelative:appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|c:\\users\\diloy\\source\\repos\\bibliotecab\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|solutionrelative:appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|c:\\users\\diloy\\source\\repos\\bibliotecab\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|c:\\users\\diloy\\source\\repos\\bibliotecab\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|c:\\users\\diloy\\source\\repos\\bibliotecab\\models\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|solutionrelative:models\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|c:\\users\\diloy\\source\\repos\\bibliotecab\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|solutionrelative:mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|c:\\users\\diloy\\source\\repos\\bibliotecab\\pages\\catalogopage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|solutionrelative:pages\\catalogopage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|c:\\users\\diloy\\source\\repos\\bibliotecab\\pages\\catalogopage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|solutionrelative:pages\\catalogopage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|c:\\users\\diloy\\source\\repos\\bibliotecab\\helpers\\imagehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|solutionrelative:helpers\\imagehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|c:\\users\\diloy\\source\\repos\\bibliotecab\\helpers\\idtoolboolconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6FEB5FC-78D2-4E71-B602-CD90E00CD360}|BibliotecaB.csproj|solutionrelative:helpers\\idtoolboolconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\diloy\\AppData\\Local\\Temp\\.vsdbgsrc\\a589ba585f00a6d0e883e039f6af68004edb31d9\\Pages_CrudPage.xaml.sg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CrudPage.xaml",
+              "DocumentMoniker": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\Pages\\CrudPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\CrudPage.xaml",
+              "ToolTip": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\Pages\\CrudPage.xaml",
+              "RelativeToolTip": "Pages\\CrudPage.xaml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAwwCQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-04T01:28:13.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LibroCrudViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\ViewModels\\LibroCrudViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\LibroCrudViewModel.cs",
+              "ToolTip": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\ViewModels\\LibroCrudViewModel.cs",
+              "RelativeToolTip": "ViewModels\\LibroCrudViewModel.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAA1wCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T02:49:53.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LibroRespository.cs",
+              "DocumentMoniker": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\Repositorios\\LibroRespository.cs",
+              "RelativeDocumentMoniker": "Repositorios\\LibroRespository.cs",
+              "ToolTip": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\Repositorios\\LibroRespository.cs",
+              "RelativeToolTip": "Repositorios\\LibroRespository.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T01:11:41.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CatalogoViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\ViewModels\\CatalogoViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\CatalogoViewModel.cs",
+              "ToolTip": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\ViewModels\\CatalogoViewModel.cs",
+              "RelativeToolTip": "ViewModels\\CatalogoViewModel.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwCkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T01:50:12.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\AppShell.xaml",
+              "RelativeDocumentMoniker": "AppShell.xaml",
+              "ToolTip": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\AppShell.xaml",
+              "RelativeToolTip": "AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-03T01:58:48.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\AppShell.xaml.cs",
+              "RelativeToolTip": "AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T01:05:25.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DetalleViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\ViewModels\\DetalleViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\DetalleViewModel.cs",
+              "ToolTip": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\ViewModels\\DetalleViewModel.cs",
+              "RelativeToolTip": "ViewModels\\DetalleViewModel.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAswB4AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T02:38:11.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DataContext.cs",
+              "DocumentMoniker": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\Models\\DataContext.cs",
+              "RelativeDocumentMoniker": "Models\\DataContext.cs",
+              "ToolTip": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\Models\\DataContext.cs",
+              "RelativeToolTip": "Models\\DataContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T18:36:53.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Libro.cs",
+              "DocumentMoniker": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\Models\\Libro.cs",
+              "RelativeDocumentMoniker": "Models\\Libro.cs",
+              "ToolTip": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\Models\\Libro.cs",
+              "RelativeToolTip": "Models\\Libro.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAkwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T01:14:35.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "MauiProgram.cs",
+              "ToolTip": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\MauiProgram.cs",
+              "RelativeToolTip": "MauiProgram.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAiwC4AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T01:17:31.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T01:19:36.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-03T02:24:40.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CatalogoPage.xaml",
+              "DocumentMoniker": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\Pages\\CatalogoPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\CatalogoPage.xaml",
+              "ToolTip": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\Pages\\CatalogoPage.xaml",
+              "RelativeToolTip": "Pages\\CatalogoPage.xaml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-03T22:25:04.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CatalogoPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\Pages\\CatalogoPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\CatalogoPage.xaml.cs",
+              "ToolTip": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\Pages\\CatalogoPage.xaml.cs",
+              "RelativeToolTip": "Pages\\CatalogoPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T01:45:53.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ImageHelper.cs",
+              "DocumentMoniker": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\Helpers\\ImageHelper.cs",
+              "RelativeDocumentMoniker": "Helpers\\ImageHelper.cs",
+              "ToolTip": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\Helpers\\ImageHelper.cs",
+              "RelativeToolTip": "Helpers\\ImageHelper.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAowCgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T02:48:44.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IdToolBoolConverter.cs",
+              "DocumentMoniker": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\Helpers\\IdToolBoolConverter.cs",
+              "RelativeDocumentMoniker": "Helpers\\IdToolBoolConverter.cs",
+              "ToolTip": "C:\\Users\\diloy\\source\\repos\\BibliotecaB\\Helpers\\IdToolBoolConverter.cs",
+              "RelativeToolTip": "Helpers\\IdToolBoolConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T02:24:04.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Pages_CrudPage.xaml.sg.cs",
+              "DocumentMoniker": "C:\\Users\\diloy\\AppData\\Local\\Temp\\.vsdbgsrc\\a589ba585f00a6d0e883e039f6af68004edb31d9\\Pages_CrudPage.xaml.sg.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\a589ba585f00a6d0e883e039f6af68004edb31d9\\Pages_CrudPage.xaml.sg.cs",
+              "ToolTip": "C:\\Users\\diloy\\AppData\\Local\\Temp\\.vsdbgsrc\\a589ba585f00a6d0e883e039f6af68004edb31d9\\Pages_CrudPage.xaml.sg.cs",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\a589ba585f00a6d0e883e039f6af68004edb31d9\\Pages_CrudPage.xaml.sg.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBYAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T02:17:41.267Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

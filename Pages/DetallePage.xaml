@@ -1,0 +1,105 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BibliotecaB.Pages.DetallePage"
+             xmlns:vm="clr-namespace:BibliotecaB.ViewModels"
+             xmlns:conv="clr-namespace:BibliotecaB.Helpers"
+             x:DataType="vm:DetalleViewModel"
+             Title="Detalle del Libro">
+
+    <ContentPage.Resources>
+        <!-- Referencia al conversor local para invertir el booleano -->
+        <conv:InvertBoolConverter x:Key="InvertBoolConverter" />
+    </ContentPage.Resources>
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="15" Padding="20">
+
+            <!-- Controles de Imagen y Botón de Cambio (visible solo en edición) -->
+            <Grid>
+                <Image Source="{Binding Libro.Imagen}"
+                       Aspect="AspectFit" 
+                       HeightRequest="250"
+                       HorizontalOptions="Center"/>
+
+                <!-- Botón de Cambiar Imagen, visible solo en modo de edición -->
+                <Button Text="Cambiar Imagen"
+                        Command="{Binding CambiarImagenAsyncCommand}"
+                        IsVisible="{Binding EstaEditando}"
+                        HorizontalOptions="End" VerticalOptions="End"
+                        Margin="0,0,10,10"
+                        BackgroundColor="#1E90FF"
+                        TextColor="White"
+                        CornerRadius="8"
+                        Opacity="0.9"/>
+            </Grid>
+
+            <!-- Título: Editable en modo de edición (IsReadOnly = !EstaEditando) -->
+            <Entry Text="{Binding Libro.Titulo}" 
+                   FontSize="Large" 
+                   FontAttributes="Bold" 
+                   HorizontalOptions="Fill"
+                   Placeholder="Título del Libro"
+                   IsReadOnly="{Binding EstaEditando, Converter={StaticResource InvertBoolConverter}}"
+                   HorizontalTextAlignment="Center"
+                   Margin="0, 10, 0, 0"/>
+
+            <!-- Autor: Editable en modo de edición -->
+            <Entry Text="{Binding Libro.Autor}" 
+                   FontSize="Medium" 
+                   HorizontalOptions="Fill"
+                   Placeholder="Nombre del Autor"
+                   IsReadOnly="{Binding EstaEditando, Converter={StaticResource InvertBoolConverter}}"
+                   HorizontalTextAlignment="Center"/>
+
+            <BoxView HeightRequest="1" Color="#DDD" Margin="0, 10, 0, 10"/>
+
+            <!-- Grid de Metadatos (Editorial y Género) -->
+            <Grid RowDefinitions="Auto,Auto"
+                  ColumnDefinitions="Auto,*"
+                  ColumnSpacing="10"
+                  RowSpacing="5">
+
+                <!-- Editorial -->
+                <Label Grid.Column="0" Text="Editorial:" FontAttributes="Bold" VerticalOptions="Center"/>
+                <Entry Grid.Column="1" 
+                       Text="{Binding Libro.Editorial}"
+                       Placeholder="Editorial"
+                       IsReadOnly="{Binding EstaEditando, Converter={StaticResource InvertBoolConverter}}"/>
+
+                <!-- Género -->
+                <Label Grid.Row="1" Grid.Column="0" Text="Género:" FontAttributes="Bold" VerticalOptions="Center"/>
+                <Entry Grid.Row="1" Grid.Column="1" 
+                       Text="{Binding Libro.Genero}"
+                       Placeholder="Género"
+                       IsReadOnly="{Binding EstaEditando, Converter={StaticResource InvertBoolConverter}}"/>
+
+            </Grid>
+
+            <BoxView HeightRequest="1" Color="#DDD" Margin="0, 10, 0, 10"/>
+
+            <!-- Descripción: Se usa Editor para multilínea -->
+            <Label Text="Descripción" FontAttributes="Bold"/>
+            <Editor Text="{Binding Libro.Descripcion}" 
+                    HeightRequest="150"
+                    Placeholder="Añade la descripción del libro"
+                    IsReadOnly="{Binding EstaEditando, Converter={StaticResource InvertBoolConverter}}"/>
+
+            <!-- Botón Editar/Guardar -->
+            <Button Text="{Binding TextoBotonEditar}"
+                    Command="{Binding ToggleEdicionCommand}"
+                    BackgroundColor="#007ACC" 
+                    TextColor="White"
+                    CornerRadius="10"
+                    Margin="0, 20, 0, 5"/>
+
+            <!-- Botón Eliminar (Visible solo en modo de vista/no edición) -->
+            <Button Text="Eliminar Libro"
+                    Command="{Binding EliminarLibroCommand}"
+                    BackgroundColor="#CC0000" 
+                    TextColor="White" 
+                    CornerRadius="10"
+                    IsVisible="{Binding EstaEditando, Converter={StaticResource InvertBoolConverter}}" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

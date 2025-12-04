@@ -1,0 +1,55 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BibliotecaB.Pages.CrudPage"
+             xmlns:vm="clr-namespace:BibliotecaB.ViewModels"
+             x:DataType="vm:LibroCrudViewModel"
+             Title="{Binding TituloPagina}">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="15" Padding="20">
+
+            <Label Text="{Binding TituloPagina}"
+                   FontSize="Large" FontAttributes="Bold"
+                   HorizontalOptions="Center" TextColor="#007ACC"/>
+
+            <Frame Padding="15" CornerRadius="10" BackgroundColor="#F9F9F9">
+
+                <VerticalStackLayout Spacing="12">
+
+                    <Label Text="Título" FontAttributes="Bold"/>
+                    <Entry Text="{Binding NuevoLibro.Titulo}" />
+
+                    <Label Text="Autor" FontAttributes="Bold"/>
+                    <Entry Text="{Binding NuevoLibro.Autor}" />
+
+                    <Label Text="Editorial" FontAttributes="Bold"/>
+                    <Entry Text="{Binding NuevoLibro.Editorial}" />
+
+                    <Label Text="Género" FontAttributes="Bold"/>
+                    <Entry Text="{Binding NuevoLibro.Genero}" />
+
+                    <Label Text="Imagen" FontAttributes="Bold"/>
+
+                    <!-- Vista previa -->
+                    <Image Source="{Binding NuevoLibro.Imagen}"
+                           HeightRequest="150" BackgroundColor="#ddd"/>
+
+                    <!-- Botón para MediaPicker -->
+                    <Button Text="Seleccionar Imagen"
+                            Command="{Binding SeleccionarImagenCommand}"
+                            BackgroundColor="#888" TextColor="White" />
+
+                    <Label Text="Descripción" FontAttributes="Bold"/>
+                    <Editor Text="{Binding NuevoLibro.Descripcion}"
+                            HeightRequest="100" />
+
+                </VerticalStackLayout>
+            </Frame>
+
+            <Button Text="Guardar"
+                    Command="{Binding CrearLibroCommand}"
+                    BackgroundColor="#00AA00" TextColor="White" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,87 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BibliotecaB.Pages.CatalogoPage"
+             xmlns:vm="clr-namespace:BibliotecaB.ViewModels"
+             xmlns:models="clr-namespace:BibliotecaB.Models"
+             Title="Catálogo de Libros"
+             x:DataType="vm:CatalogoViewModel">
+
+    <Grid RowDefinitions="Auto, *, Auto">
+
+        <!-- Barra superior -->
+        <HorizontalStackLayout Grid.Row="0" Spacing="10" Padding="10" BackgroundColor="#EFEFEF">
+            <Label Text="Ordenar por:" VerticalOptions="Center" FontAttributes="Bold" />
+
+            <Picker Title="Selecciona Criterio"
+                    WidthRequest="150"
+                    SelectedItem="{Binding CriterioOrdenamiento}">
+                <Picker.ItemsSource>
+                    <x:Array Type="{x:Type x:String}">
+                        <x:String>Titulo</x:String>
+                        <x:String>Autor</x:String>
+                        <x:String>Editorial</x:String>
+                        <x:String>Genero</x:String>
+                    </x:Array>
+                </Picker.ItemsSource>
+            </Picker>
+
+            <Button Text="Ordenar"
+                    Command="{Binding CambiarOrdenamientoCommand}"
+                    CommandParameter="{Binding CriterioOrdenamiento}"
+                    BackgroundColor="#007ACC" TextColor="White" CornerRadius="8" />
+
+            <Button Text="+" FontSize="Large" FontAttributes="Bold"
+                    HorizontalOptions="EndAndExpand"
+                    Command="{Binding NavegarACrudCommand}"
+                    BackgroundColor="#00AA00" TextColor="White"
+                    CornerRadius="20" WidthRequest="40" HeightRequest="40" />
+        </HorizontalStackLayout>
+
+        <!-- Lista -->
+        <CollectionView Grid.Row="1"
+                        ItemsSource="{Binding Libros}">
+            <CollectionView.ItemsLayout>
+                <GridItemsLayout Span="1" Orientation="Vertical" />
+            </CollectionView.ItemsLayout>
+
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="models:Libro">
+                    <Frame Margin="10,5" Padding="15"
+                           CornerRadius="10" HasShadow="True" BackgroundColor="White">
+                        <Grid ColumnDefinitions="80, *, Auto" ColumnSpacing="15">
+
+                            <!-- Imagen -->
+                            <Image Grid.Column="0"
+                                   Source="{Binding Imagen}"
+                                   Aspect="AspectFill"
+                                   HeightRequest="80" WidthRequest="80" />
+                            
+                            <Image Grid.Column="2"
+                                   Source="chevron_right.png"
+                                   HeightRequest="20" WidthRequest="20" />
+
+                            <!-- Info -->
+                            <VerticalStackLayout Grid.Column="1">
+                                <Label Text="{Binding Titulo}" FontSize="Medium" FontAttributes="Bold" />
+                                <Label Text="{Binding Autor}" FontSize="Small" />
+                                <Label Text="{Binding Editorial}" FontSize="Small" />
+                            </VerticalStackLayout>
+
+                            <!-- Navegar al detalle -->
+                            <Grid.GestureRecognizers>
+                                <TapGestureRecognizer
+                                    Command="{Binding Source={RelativeSource AncestorType={x:Type vm:CatalogoViewModel}}, Path=VerDetalleCommand}"
+                                    CommandParameter="{Binding .}" />
+                            </Grid.GestureRecognizers>
+
+                        </Grid>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <Label Grid.Row="2" Text="Desliza hacia abajo para recargar..."
+               HorizontalOptions="Center" FontSize="Small" TextColor="#999" />
+
+    </Grid>
+</ContentPage>

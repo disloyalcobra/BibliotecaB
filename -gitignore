@@ -1,0 +1,22 @@
+# Archivos de Visual Studio (Archivos de la Solución y Proyecto)
+*.suo
+*.user
+*.useros
+*.sln.docstates
+
+# Archivos Binarios/Salida
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+*.pdb
+*.intellisense
+
+# Directorio de Visual Studio (¡Esto es lo más importante!)
+.vs/
+*.vspscc
+*.vssscc
+
+# Paquetes de NuGet
+packages/
+*.nupkg
